@@ -1,39 +1,35 @@
 {
-  "generatedAt": "2026-12-13T19:48:33.182Z",
+  "generatedAt": "2026-12-14T22:11:24.416Z",
   "currency": "EUR",
   "stats": {
     "cards": 103,
-    "priced": 94,
-    "flagged": 106,
+    "priced": 93,
+    "flagged": 108,
     "errors": 0
   },
   "prices": {
     "swsh11-180|normal": {
-      "eur": 193.54,
-      "confidence": "medium",
-      "spread": null,
+      "eur": 161.25,
+      "confidence": "low",
+      "spread": 64.59,
       "flags": [
-        "single_source"
+        "sources_diverge"
       ],
-      "cardmarketUrl": null,
+      "cardmarketUrl": "https://prices.pokemontcg.io/cardmarket/swsh11-180",
       "sources": {
+        "ptcg": {
+          "value": 128.95,
+          "field": "trendPrice",
+          "reliable": true,
+          "updated": "2025/11/18"
+        },
         "tcgdex": {
           "value": 193.54,
           "field": "trend",
           "reliable": true,
-          "updated": "2026-12-13T12:23:52.799Z"
+          "updated": "2026-12-14T12:23:52.568Z"
         }
       }
-    },
-    "sv9-161|normal": {
-      "eur": null,
-      "confidence": "none",
-      "spread": null,
-      "flags": [
-        "no_data"
-      ],
-      "cardmarketUrl": null,
-      "sources": {}
     },
     "swsh10tg-TG15|normal": {
       "eur": 11.01,
@@ -54,58 +50,7 @@
           "value": 13.05,
           "field": "trend",
           "reliable": true,
-          "updated": "2026-12-13T12:23:52.803Z"
-        }
-      }
-    },
-    "sv8pt5-65|reverse": {
-      "eur": 0.22,
-      "confidence": "low",
-      "spread": null,
-      "flags": [
-        "estimate_from_usd"
-      ],
-      "cardmarketUrl": "https://prices.pokemontcg.io/tcgplayer/sv8pt5-65",
-      "sources": {
-        "tcgplayer_usd": {
-          "value": 0.24,
-          "field": "market",
-          "reliable": false,
-          "unit": "USD"
-        }
-      }
-    },
-    "sv8-207|normal": {
-      "eur": 5.55,
-      "confidence": "medium",
-      "spread": null,
-      "flags": [
-        "single_source"
-      ],
-      "cardmarketUrl": "https://prices.pokemontcg.io/cardmarket/sv8-207",
-      "sources": {
-        "ptcg": {
-          "value": 5.55,
-          "field": "trendPrice",
-          "reliable": true,
-          "updated": "2025/11/18"
-        }
-      }
-    },
-    "sv8pt5-142|normal": {
-      "eur": 0.57,
-      "confidence": "low",
-      "spread": null,
-      "flags": [
-        "estimate_from_usd"
-      ],
-      "cardmarketUrl": "https://prices.pokemontcg.io/tcgplayer/sv8pt5-142",
-      "sources": {
-        "tcgplayer_usd": {
-          "value": 0.62,
-          "field": "market",
-          "reliable": false,
-          "unit": "USD"
+          "updated": "2026-12-14T12:23:52.568Z"
         }
       }
     },
@@ -126,33 +71,6 @@
         }
       }
     },
-    "sv8pt5-136|normal": {
-      "eur": 0.88,
-      "confidence": "low",
-      "spread": null,
-      "flags": [
-        "estimate_from_usd"
-      ],
-      "cardmarketUrl": "https://prices.pokemontcg.io/tcgplayer/sv8pt5-136",
-      "sources": {
-        "tcgplayer_usd": {
-          "value": 0.96,
-          "field": "market",
-          "reliable": false,
-          "unit": "USD"
-        }
-      }
-    },
-    "sv9-173|normal": {
-      "eur": null,
-      "confidence": "none",
-      "spread": null,
-      "flags": [
-        "no_data"
-      ],
-      "cardmarketUrl": null,
-      "sources": {}
-    },
     "sv8-36|normal": {
       "eur": 1.92,
       "confidence": "medium",
@@ -170,17 +88,95 @@
         }
       }
     },
-    "sv8pt5-26|normal": {
-      "eur": 2.38,
+    "sv9-173|normal": {
+      "eur": 4.98,
+      "confidence": "medium",
+      "spread": null,
+      "flags": [
+        "single_source"
+      ],
+      "cardmarketUrl": "https://prices.pokemontcg.io/cardmarket/sv9-173",
+      "sources": {
+        "ptcg": {
+          "value": 4.98,
+          "field": "trendPrice",
+          "reliable": true,
+          "updated": "2025/11/18"
+        }
+      }
+    },
+    "sv8-207|normal": {
+      "eur": 5.55,
+      "confidence": "medium",
+      "spread": null,
+      "flags": [
+        "single_source"
+      ],
+      "cardmarketUrl": "https://prices.pokemontcg.io/cardmarket/sv8-207",
+      "sources": {
+        "ptcg": {
+          "value": 5.55,
+          "field": "trendPrice",
+          "reliable": true,
+          "updated": "2025/11/18"
+        }
+      }
+    },
+    "sv8pt5-73|normal": {
+      "eur": 1.57,
       "confidence": "low",
       "spread": null,
       "flags": [
         "estimate_from_usd"
       ],
-      "cardmarketUrl": "https://prices.pokemontcg.io/tcgplayer/sv8pt5-26",
+      "cardmarketUrl": "https://prices.pokemontcg.io/tcgplayer/sv8pt5-73",
       "sources": {
         "tcgplayer_usd": {
-          "value": 2.59,
+          "value": 1.71,
+          "field": "market",
+          "reliable": false,
+          "unit": "USD"
+        }
+      }
+    },
+    "sv8pt5-65|reverse": {
+      "eur": null,
+      "confidence": "none",
+      "spread": null,
+      "flags": [
+        "no_data"
+      ],
+      "cardmarketUrl": null,
+      "sources": {}
+    },
+    "sv8pt5-136|normal": {
+      "eur": 0.88,
+      "confidence": "low",
+      "spread": null,
+      "flags": [
+        "estimate_from_usd"
+      ],
+      "cardmarketUrl": "https://prices.pokemontcg.io/tcgplayer/sv8pt5-136",
+      "sources": {
+        "tcgplayer_usd": {
+          "value": 0.96,
+          "field": "market",
+          "reliable": false,
+          "unit": "USD"
+        }
+      }
+    },
+    "sv8pt5-142|normal": {
+      "eur": 0.57,
+      "confidence": "low",
+      "spread": null,
+      "flags": [
+        "estimate_from_usd"
+      ],
+      "cardmarketUrl": "https://prices.pokemontcg.io/tcgplayer/sv8pt5-142",
+      "sources": {
+        "tcgplayer_usd": {
+          "value": 0.62,
           "field": "market",
           "reliable": false,
           "unit": "USD"
@@ -204,55 +200,48 @@
           "value": 0.69,
           "field": "trend",
           "reliable": true,
-          "updated": "2026-12-13T12:23:52.857Z"
+          "updated": "2026-12-14T12:23:52.568Z"
         }
       }
     },
-    "sv9-166|normal": {
-      "eur": 2.85,
+    "sv9-161|normal": {
+      "eur": null,
+      "confidence": "none",
+      "spread": null,
+      "flags": [
+        "no_data"
+      ],
+      "cardmarketUrl": null,
+      "sources": {}
+    },
+    "swsh11-49|normal": {
+      "eur": 1.4,
       "confidence": "medium",
       "spread": null,
       "flags": [
         "single_source"
       ],
-      "cardmarketUrl": "https://prices.pokemontcg.io/cardmarket/sv9-166",
+      "cardmarketUrl": "https://prices.pokemontcg.io/cardmarket/swsh11-49",
       "sources": {
         "ptcg": {
-          "value": 2.85,
+          "value": 1.4,
           "field": "trendPrice",
           "reliable": true,
-          "updated": "2025/11/18"
+          "updated": "2026/02/21"
         }
       }
     },
-    "sv8pt5-119|normal": {
-      "eur": 0.43,
+    "sv8pt5-26|normal": {
+      "eur": 2.38,
       "confidence": "low",
       "spread": null,
       "flags": [
         "estimate_from_usd"
       ],
-      "cardmarketUrl": "https://prices.pokemontcg.io/tcgplayer/sv8pt5-119",
+      "cardmarketUrl": "https://prices.pokemontcg.io/tcgplayer/sv8pt5-26",
       "sources": {
         "tcgplayer_usd": {
-          "value": 0.47,
-          "field": "market",
-          "reliable": false,
-          "unit": "USD"
-        }
-      }
-    },
-    "sv8pt5-73|normal": {
-      "eur": 1.57,
-      "confidence": "low",
-      "spread": null,
-      "flags": [
-        "estimate_from_usd"
-      ],
-      "cardmarketUrl": "https://prices.pokemontcg.io/tcgplayer/sv8pt5-73",
-      "sources": {
-        "tcgplayer_usd": {
-          "value": 1.71,
+          "value": 2.59,
           "field": "market",
           "reliable": false,
           "unit": "USD"
@@ -276,6 +265,50 @@
         }
       }
     },
+    "sv9-79|normal": {
+      "eur": 0.54,
+      "confidence": "medium",
+      "spread": null,
+      "flags": [
+        "single_source"
+      ],
+      "cardmarketUrl": "https://prices.pokemontcg.io/cardmarket/sv9-79",
+      "sources": {
+        "ptcg": {
+          "value": 0.54,
+          "field": "trendPrice",
+          "reliable": true,
+          "updated": "2026/01/19"
+        }
+      }
+    },
+    "sv8pt5-119|normal": {
+      "eur": 0.43,
+      "confidence": "low",
+      "spread": null,
+      "flags": [
+        "estimate_from_usd"
+      ],
+      "cardmarketUrl": "https://prices.pokemontcg.io/tcgplayer/sv8pt5-119",
+      "sources": {
+        "tcgplayer_usd": {
+          "value": 0.47,
+          "field": "market",
+          "reliable": false,
+          "unit": "USD"
+        }
+      }
+    },
+    "sv9-166|normal": {
+      "eur": null,
+      "confidence": "none",
+      "spread": null,
+      "flags": [
+        "no_data"
+      ],
+      "cardmarketUrl": null,
+      "sources": {}
+    },
     "me1-181|normal": {
       "eur": 65.21,
       "confidence": "low",
@@ -290,23 +323,6 @@
           "field": "market",
           "reliable": false,
           "unit": "USD"
-        }
-      }
-    },
-    "sv9-174|normal": {
-      "eur": 1.18,
-      "confidence": "medium",
-      "spread": null,
-      "flags": [
-        "single_source"
-      ],
-      "cardmarketUrl": "https://prices.pokemontcg.io/cardmarket/sv9-174",
-      "sources": {
-        "ptcg": {
-          "value": 1.18,
-          "field": "trendPrice",
-          "reliable": true,
-          "updated": "2025/11/18"
         }
       }
     },
@@ -327,23 +343,6 @@
         }
       }
     },
-    "swsh11-49|normal": {
-      "eur": 1.4,
-      "confidence": "medium",
-      "spread": null,
-      "flags": [
-        "single_source"
-      ],
-      "cardmarketUrl": "https://prices.pokemontcg.io/cardmarket/swsh11-49",
-      "sources": {
-        "ptcg": {
-          "value": 1.4,
-          "field": "trendPrice",
-          "reliable": true,
-          "updated": "2026/02/21"
-        }
-      }
-    },
     "me2-98|normal": {
       "eur": 10.29,
       "confidence": "low",
@@ -361,140 +360,20 @@
         }
       }
     },
-    "sv8pt5-56|normal": {
-      "eur": 0.62,
-      "confidence": "low",
-      "spread": null,
-      "flags": [
-        "estimate_from_usd"
-      ],
-      "cardmarketUrl": "https://prices.pokemontcg.io/tcgplayer/sv8pt5-56",
-      "sources": {
-        "tcgplayer_usd": {
-          "value": 0.67,
-          "field": "market",
-          "reliable": false,
-          "unit": "USD"
-        }
-      }
-    },
     "swsh12pt5-102|normal": {
-      "eur": null,
-      "confidence": "none",
-      "spread": null,
-      "flags": [
-        "no_data"
-      ],
-      "cardmarketUrl": null,
-      "sources": {}
-    },
-    "sv8-147|normal": {
-      "eur": 0.52,
+      "eur": 6.06,
       "confidence": "medium",
       "spread": null,
       "flags": [
         "single_source"
       ],
-      "cardmarketUrl": "https://prices.pokemontcg.io/cardmarket/sv8-147",
+      "cardmarketUrl": "https://prices.pokemontcg.io/cardmarket/swsh12pt5-102",
       "sources": {
         "ptcg": {
-          "value": 0.52,
+          "value": 6.06,
           "field": "trendPrice",
           "reliable": true,
-          "updated": "2025/11/21"
-        }
-      }
-    },
-    "swsh11-124|normal": {
-      "eur": 0.73,
-      "confidence": "high",
-      "spread": 0.32,
-      "flags": [],
-      "cardmarketUrl": "https://prices.pokemontcg.io/cardmarket/swsh11-124",
-      "sources": {
-        "ptcg": {
-          "value": 0.57,
-          "field": "trendPrice",
-          "reliable": true,
-          "updated": "2025/11/21"
-        },
-        "tcgdex": {
-          "value": 0.89,
-          "field": "trend",
-          "reliable": true,
-          "updated": "2026-12-13T12:23:52.796Z"
-        }
-      }
-    },
-    "swshp-SWSH257|normal": {
-      "eur": 0.55,
-      "confidence": "high",
-      "spread": 0.15,
-      "flags": [],
-      "cardmarketUrl": "https://prices.pokemontcg.io/cardmarket/swshp-SWSH257",
-      "sources": {
-        "ptcg": {
-          "value": 0.48,
-          "field": "trendPrice",
-          "reliable": true,
-          "updated": "2025/11/18"
-        },
-        "tcgdex": {
-          "value": 0.63,
-          "field": "trend",
-          "reliable": true,
-          "updated": "2026-12-13T12:23:52.828Z"
-        }
-      }
-    },
-    "sv9-79|normal": {
-      "eur": 0.54,
-      "confidence": "medium",
-      "spread": null,
-      "flags": [
-        "single_source"
-      ],
-      "cardmarketUrl": "https://prices.pokemontcg.io/cardmarket/sv9-79",
-      "sources": {
-        "ptcg": {
-          "value": 0.54,
-          "field": "trendPrice",
-          "reliable": true,
-          "updated": "2026/01/19"
-        }
-      }
-    },
-    "sv09-162|normal": {
-      "eur": 9.58,
-      "confidence": "medium",
-      "spread": null,
-      "flags": [
-        "single_source"
-      ],
-      "cardmarketUrl": null,
-      "sources": {
-        "tcgdex": {
-          "value": 9.58,
-          "field": "trend",
-          "reliable": true,
-          "updated": "2026-12-13T12:23:52.828Z"
-        }
-      }
-    },
-    "sv09-167|normal": {
-      "eur": 18.41,
-      "confidence": "medium",
-      "spread": null,
-      "flags": [
-        "single_source"
-      ],
-      "cardmarketUrl": null,
-      "sources": {
-        "tcgdex": {
-          "value": 18.41,
-          "field": "trend",
-          "reliable": true,
-          "updated": "2026-12-13T12:23:52.816Z"
+          "updated": "2025/12/12"
         }
       }
     },
@@ -515,54 +394,64 @@
         }
       }
     },
-    "mep-039|normal": {
-      "eur": 17.99,
+    "sv8-147|normal": {
+      "eur": 0.52,
       "confidence": "medium",
       "spread": null,
       "flags": [
         "single_source"
       ],
-      "cardmarketUrl": null,
+      "cardmarketUrl": "https://prices.pokemontcg.io/cardmarket/sv8-147",
       "sources": {
-        "tcgdex": {
-          "value": 17.99,
-          "field": "trend",
+        "ptcg": {
+          "value": 0.52,
+          "field": "trendPrice",
           "reliable": true,
-          "updated": "2026-12-13T12:23:52.828Z"
+          "updated": "2025/11/21"
         }
       }
     },
-    "mep-037|normal": {
-      "eur": 19.2,
-      "confidence": "medium",
+    "sv8pt5-56|normal": {
+      "eur": 0.62,
+      "confidence": "low",
       "spread": null,
       "flags": [
-        "single_source"
+        "estimate_from_usd"
       ],
-      "cardmarketUrl": null,
+      "cardmarketUrl": "https://prices.pokemontcg.io/tcgplayer/sv8pt5-56",
       "sources": {
-        "tcgdex": {
-          "value": 19.2,
-          "field": "trend",
-          "reliable": true,
-          "updated": "2026-12-13T12:23:52.816Z"
+        "tcgplayer_usd": {
+          "value": 0.67,
+          "field": "market",
+          "reliable": false,
+          "unit": "USD"
         }
       }
     },
-    "mep-042|normal": {
-      "eur": 7.97,
+    "sv9-174|normal": {
+      "eur": null,
+      "confidence": "none",
+      "spread": null,
+      "flags": [
+        "no_data"
+      ],
+      "cardmarketUrl": null,
+      "sources": {}
+    },
+    "sv9-98|normal": {
+      "eur": 2.74,
       "confidence": "medium",
       "spread": null,
       "flags": [
         "single_source"
       ],
-      "cardmarketUrl": null,
+      "cardmarketUrl": "https://prices.pokemontcg.io/cardmarket/sv9-98",
       "sources": {
-        "tcgdex": {
-          "value": 7.97,
-          "field": "trend",
+        "ptcg": {
+          "value": 2.74,
+          "field": "trendPrice",
           "reliable": true,
-          "updated": "2026-12-13T12:23:52.819Z"
+          "updated": "2026/01/16"
         }
       }
     },
@@ -583,20 +472,71 @@
         }
       }
     },
-    "sv9-98|normal": {
-      "eur": 2.74,
+    "sv09-162|normal": {
+      "eur": 9.58,
       "confidence": "medium",
       "spread": null,
       "flags": [
         "single_source"
       ],
-      "cardmarketUrl": "https://prices.pokemontcg.io/cardmarket/sv9-98",
+      "cardmarketUrl": null,
       "sources": {
-        "ptcg": {
-          "value": 2.74,
-          "field": "trendPrice",
+        "tcgdex": {
+          "value": 9.58,
+          "field": "trend",
           "reliable": true,
-          "updated": "2026/01/16"
+          "updated": "2026-12-14T12:23:52.575Z"
+        }
+      }
+    },
+    "swshp-SWSH257|normal": {
+      "eur": 0.63,
+      "confidence": "medium",
+      "spread": null,
+      "flags": [
+        "single_source"
+      ],
+      "cardmarketUrl": null,
+      "sources": {
+        "tcgdex": {
+          "value": 0.63,
+          "field": "trend",
+          "reliable": true,
+          "updated": "2026-12-14T12:23:52.585Z"
+        }
+      }
+    },
+    "mep-039|normal": {
+      "eur": 17.99,
+      "confidence": "medium",
+      "spread": null,
+      "flags": [
+        "single_source"
+      ],
+      "cardmarketUrl": null,
+      "sources": {
+        "tcgdex": {
+          "value": 17.99,
+          "field": "trend",
+          "reliable": true,
+          "updated": "2026-12-14T12:23:52.575Z"
+        }
+      }
+    },
+    "sv09-167|normal": {
+      "eur": 18.41,
+      "confidence": "medium",
+      "spread": null,
+      "flags": [
+        "single_source"
+      ],
+      "cardmarketUrl": null,
+      "sources": {
+        "tcgdex": {
+          "value": 18.41,
+          "field": "trend",
+          "reliable": true,
+          "updated": "2026-12-14T12:23:52.568Z"
         }
       }
     },
@@ -613,12 +553,12 @@
           "value": 20.63,
           "field": "trend",
           "reliable": true,
-          "updated": "2026-12-13T12:23:52.819Z"
+          "updated": "2026-12-14T12:23:52.553Z"
         }
       }
     },
-    "mep-040|normal": {
-      "eur": 5.63,
+    "mep-042|normal": {
+      "eur": 7.97,
       "confidence": "medium",
       "spread": null,
       "flags": [
@@ -627,67 +567,10 @@
       "cardmarketUrl": null,
       "sources": {
         "tcgdex": {
-          "value": 5.63,
+          "value": 7.97,
           "field": "trend",
           "reliable": true,
-          "updated": "2026-12-13T12:23:52.816Z"
-        }
-      }
-    },
-    "swshp-SWSH291|normal": {
-      "eur": 10.87,
-      "confidence": "low",
-      "spread": 4.05,
-      "flags": [
-        "sources_diverge"
-      ],
-      "cardmarketUrl": "https://prices.pokemontcg.io/cardmarket/swshp-SWSH291",
-      "sources": {
-        "ptcg": {
-          "value": 8.84,
-          "field": "trendPrice",
-          "reliable": true,
-          "updated": "2025/11/18"
-        },
-        "tcgdex": {
-          "value": 12.89,
-          "field": "trend",
-          "reliable": true,
-          "updated": "2026-12-13T12:23:52.828Z"
-        }
-      }
-    },
-    "sv01-207|normal": {
-      "eur": 9.34,
-      "confidence": "medium",
-      "spread": null,
-      "flags": [
-        "single_source"
-      ],
-      "cardmarketUrl": null,
-      "sources": {
-        "tcgdex": {
-          "value": 9.34,
-          "field": "trend",
-          "reliable": true,
-          "updated": "2026-12-13T12:23:52.828Z"
-        }
-      }
-    },
-    "me02.5-289|normal": {
-      "eur": 56.31,
-      "confidence": "medium",
-      "spread": null,
-      "flags": [
-        "single_source"
-      ],
-      "cardmarketUrl": null,
-      "sources": {
-        "tcgdex": {
-          "value": 56.31,
-          "field": "trend",
-          "reliable": true,
-          "updated": "2026-12-13T12:23:52.828Z"
+          "updated": "2026-12-14T12:23:52.585Z"
         }
       }
     },
@@ -704,21 +587,83 @@
           "value": 4.87,
           "field": "trend",
           "reliable": true,
-          "updated": "2026-12-13T12:23:52.796Z"
+          "updated": "2026-12-14T12:23:52.575Z"
+        }
+      }
+    },
+    "swsh11-124|normal": {
+      "eur": 0.73,
+      "confidence": "high",
+      "spread": 0.32,
+      "flags": [],
+      "cardmarketUrl": "https://prices.pokemontcg.io/cardmarket/swsh11-124",
+      "sources": {
+        "ptcg": {
+          "value": 0.57,
+          "field": "trendPrice",
+          "reliable": true,
+          "updated": "2025/11/21"
+        },
+        "tcgdex": {
+          "value": 0.89,
+          "field": "trend",
+          "reliable": true,
+          "updated": "2026-12-14T12:23:52.553Z"
+        }
+      }
+    },
+    "mep-045|normal": {
+      "eur": 3.19,
+      "confidence": "medium",
+      "spread": null,
+      "flags": [
+        "single_source"
+      ],
+      "cardmarketUrl": null,
+      "sources": {
+        "tcgdex": {
+          "value": 3.19,
+          "field": "trend",
+          "reliable": true,
+          "updated": "2026-12-14T12:23:52.568Z"
+        }
+      }
+    },
+    "me02.5-289|normal": {
+      "eur": 56.31,
+      "confidence": "medium",
+      "spread": null,
+      "flags": [
+        "single_source"
+      ],
+      "cardmarketUrl": null,
+      "sources": {
+        "tcgdex": {
+          "value": 56.31,
+          "field": "trend",
+          "reliable": true,
+          "updated": "2026-12-14T12:23:52.562Z"
+        }
+      }
+    },
+    "mep-037|normal": {
+      "eur": 19.2,
+      "confidence": "medium",
+      "spread": null,
+      "flags": [
+        "single_source"
+      ],
+      "cardmarketUrl": null,
+      "sources": {
+        "tcgdex": {
+          "value": 19.2,
+          "field": "trend",
+          "reliable": true,
+          "updated": "2026-12-14T12:23:52.575Z"
         }
       }
     },
     "swsh12.5-GG12|normal": {
-      "eur": null,
-      "confidence": "none",
-      "spread": null,
-      "flags": [
-        "no_data"
-      ],
-      "cardmarketUrl": null,
-      "sources": {}
-    },
-    "swsh12.5-GG11|normal": {
       "eur": null,
       "confidence": "none",
       "spread": null,
@@ -741,12 +686,12 @@
           "value": 2.65,
           "field": "trend",
           "reliable": true,
-          "updated": "2026-12-13T12:23:52.803Z"
+          "updated": "2026-12-14T12:23:52.575Z"
         }
       }
     },
-    "mep-045|normal": {
-      "eur": 3.19,
+    "sv01-207|normal": {
+      "eur": 9.34,
       "confidence": "medium",
       "spread": null,
       "flags": [
@@ -755,10 +700,61 @@
       "cardmarketUrl": null,
       "sources": {
         "tcgdex": {
-          "value": 3.19,
+          "value": 9.34,
           "field": "trend",
           "reliable": true,
-          "updated": "2026-12-13T12:23:52.803Z"
+          "updated": "2026-12-14T12:23:52.568Z"
+        }
+      }
+    },
+    "mep-040|normal": {
+      "eur": 5.63,
+      "confidence": "medium",
+      "spread": null,
+      "flags": [
+        "single_source"
+      ],
+      "cardmarketUrl": null,
+      "sources": {
+        "tcgdex": {
+          "value": 5.63,
+          "field": "trend",
+          "reliable": true,
+          "updated": "2026-12-14T12:23:52.568Z"
+        }
+      }
+    },
+    "swshp-SWSH291|normal": {
+      "eur": 12.89,
+      "confidence": "medium",
+      "spread": null,
+      "flags": [
+        "single_source"
+      ],
+      "cardmarketUrl": null,
+      "sources": {
+        "tcgdex": {
+          "value": 12.89,
+          "field": "trend",
+          "reliable": true,
+          "updated": "2026-12-14T12:23:52.568Z"
+        }
+      }
+    },
+    "me03-094|normal": {
+      "eur": 14.99,
+      "confidence": "medium",
+      "spread": null,
+      "flags": [
+        "single_source"
+      ],
+      "cardmarketUrl": null,
+      "sources": {
+        "tcgdex": {
+          "value": 14.99,
+          "field": "trend",
+          "reliable": true,
+          "updated": "2026-12-14T12:23:52.568Z"
         }
       }
     },
@@ -775,9 +771,19 @@
           "value": 5.36,
           "field": "trend",
           "reliable": true,
-          "updated": "2026-12-13T12:23:52.796Z"
+          "updated": "2026-12-14T12:23:52.554Z"
         }
       }
+    },
+    "swsh12.5-GG11|normal": {
+      "eur": null,
+      "confidence": "none",
+      "spread": null,
+      "flags": [
+        "no_data"
+      ],
+      "cardmarketUrl": null,
+      "sources": {}
     },
     "svp-209|normal": {
       "eur": 1.44,
@@ -792,24 +798,7 @@
           "value": 1.44,
           "field": "trend",
           "reliable": true,
-          "updated": "2026-12-13T12:23:52.816Z"
-        }
-      }
-    },
-    "mep-009|normal": {
-      "eur": 9.49,
-      "confidence": "medium",
-      "spread": null,
-      "flags": [
-        "single_source"
-      ],
-      "cardmarketUrl": null,
-      "sources": {
-        "tcgdex": {
-          "value": 9.49,
-          "field": "trend",
-          "reliable": true,
-          "updated": "2026-12-13T12:23:52.819Z"
+          "updated": "2026-12-14T12:23:52.568Z"
         }
       }
     },
@@ -826,51 +815,7 @@
           "value": 29.36,
           "field": "trend",
           "reliable": true,
-          "updated": "2026-12-13T12:23:52.803Z"
-        }
-      }
-    },
-    "swsh12.5-GG01|normal": {
-      "eur": null,
-      "confidence": "none",
-      "spread": null,
-      "flags": [
-        "no_data"
-      ],
-      "cardmarketUrl": null,
-      "sources": {}
-    },
-    "me03-094|normal": {
-      "eur": 14.99,
-      "confidence": "medium",
-      "spread": null,
-      "flags": [
-        "single_source"
-      ],
-      "cardmarketUrl": null,
-      "sources": {
-        "tcgdex": {
-          "value": 14.99,
-          "field": "trend",
-          "reliable": true,
-          "updated": "2026-12-13T12:23:52.796Z"
-        }
-      }
-    },
-    "svp-208|normal": {
-      "eur": 7.11,
-      "confidence": "medium",
-      "spread": null,
-      "flags": [
-        "single_source"
-      ],
-      "cardmarketUrl": null,
-      "sources": {
-        "tcgdex": {
-          "value": 7.11,
-          "field": "trend",
-          "reliable": true,
-          "updated": "2026-12-13T12:23:52.819Z"
+          "updated": "2026-12-14T12:23:52.553Z"
         }
       }
     },
@@ -887,7 +832,24 @@
           "value": 3.16,
           "field": "trend",
           "reliable": true,
-          "updated": "2026-12-13T12:23:52.816Z"
+          "updated": "2026-12-14T12:23:52.568Z"
+        }
+      }
+    },
+    "svp-208|normal": {
+      "eur": 7.11,
+      "confidence": "medium",
+      "spread": null,
+      "flags": [
+        "single_source"
+      ],
+      "cardmarketUrl": null,
+      "sources": {
+        "tcgdex": {
+          "value": 7.11,
+          "field": "trend",
+          "reliable": true,
+          "updated": "2026-12-14T12:23:52.562Z"
         }
       }
     },
@@ -904,12 +866,12 @@
           "value": 29.11,
           "field": "trend",
           "reliable": true,
-          "updated": "2026-12-13T12:23:52.799Z"
+          "updated": "2026-12-14T12:23:52.562Z"
         }
       }
     },
-    "sv06.5-070|normal": {
-      "eur": 16.26,
+    "mep-009|normal": {
+      "eur": 9.49,
       "confidence": "medium",
       "spread": null,
       "flags": [
@@ -918,12 +880,22 @@
       "cardmarketUrl": null,
       "sources": {
         "tcgdex": {
-          "value": 16.26,
+          "value": 9.49,
           "field": "trend",
           "reliable": true,
-          "updated": "2026-12-13T12:23:52.828Z"
+          "updated": "2026-12-14T12:23:52.575Z"
         }
       }
+    },
+    "swsh12.5-GG01|normal": {
+      "eur": null,
+      "confidence": "none",
+      "spread": null,
+      "flags": [
+        "no_data"
+      ],
+      "cardmarketUrl": null,
+      "sources": {}
     },
     "svp-189|normal": {
       "eur": 6.64,
@@ -944,12 +916,12 @@
           "value": 7.72,
           "field": "trend",
           "reliable": true,
-          "updated": "2026-12-13T12:23:52.828Z"
+          "updated": "2026-12-14T12:23:52.553Z"
         }
       }
     },
-    "me02-107|normal": {
-      "eur": 1.62,
+    "me01-134|normal": {
+      "eur": 14.14,
       "confidence": "medium",
       "spread": null,
       "flags": [
@@ -958,10 +930,10 @@
       "cardmarketUrl": null,
       "sources": {
         "tcgdex": {
-          "value": 1.62,
+          "value": 14.14,
           "field": "trend",
           "reliable": true,
-          "updated": "2026-12-13T12:23:52.803Z"
+          "updated": "2026-12-14T12:23:52.575Z"
         }
       }
     },
@@ -978,12 +950,12 @@
           "value": 4.75,
           "field": "trend",
           "reliable": true,
-          "updated": "2026-12-13T12:23:52.803Z"
+          "updated": "2026-12-14T12:23:52.592Z"
         }
       }
     },
-    "sv04.5-225|normal": {
-      "eur": 1.26,
+    "me02-107|normal": {
+      "eur": 1.62,
       "confidence": "medium",
       "spread": null,
       "flags": [
@@ -992,10 +964,27 @@
       "cardmarketUrl": null,
       "sources": {
         "tcgdex": {
-          "value": 1.26,
+          "value": 1.62,
           "field": "trend",
           "reliable": true,
-          "updated": "2026-12-13T12:23:52.828Z"
+          "updated": "2026-12-14T12:23:52.553Z"
+        }
+      }
+    },
+    "sv06.5-070|normal": {
+      "eur": 16.26,
+      "confidence": "medium",
+      "spread": null,
+      "flags": [
+        "single_source"
+      ],
+      "cardmarketUrl": null,
+      "sources": {
+        "tcgdex": {
+          "value": 16.26,
+          "field": "trend",
+          "reliable": true,
+          "updated": "2026-12-14T12:23:52.554Z"
         }
       }
     },
@@ -1012,7 +1001,7 @@
           "value": 2.64,
           "field": "trend",
           "reliable": true,
-          "updated": "2026-12-13T12:23:52.828Z"
+          "updated": "2026-12-14T12:23:52.554Z"
         }
       }
     },
@@ -1033,24 +1022,7 @@
           "value": 2.93,
           "field": "trend",
           "reliable": true,
-          "updated": "2026-12-13T12:23:52.828Z"
-        }
-      }
-    },
-    "me01-134|normal": {
-      "eur": 14.14,
-      "confidence": "medium",
-      "spread": null,
-      "flags": [
-        "single_source"
-      ],
-      "cardmarketUrl": null,
-      "sources": {
-        "tcgdex": {
-          "value": 14.14,
-          "field": "trend",
-          "reliable": true,
-          "updated": "2026-12-13T12:23:52.803Z"
+          "updated": "2026-12-14T12:23:52.553Z"
         }
       }
     },
@@ -1067,12 +1039,12 @@
           "value": 2.29,
           "field": "trend",
           "reliable": true,
-          "updated": "2026-12-13T12:23:52.816Z"
+          "updated": "2026-12-14T12:23:52.570Z"
         }
       }
     },
-    "svp-203|normal": {
-      "eur": 5.16,
+    "sv04.5-225|normal": {
+      "eur": 1.26,
       "confidence": "medium",
       "spread": null,
       "flags": [
@@ -1081,10 +1053,50 @@
       "cardmarketUrl": null,
       "sources": {
         "tcgdex": {
+          "value": 1.26,
+          "field": "trend",
+          "reliable": true,
+          "updated": "2026-12-14T12:23:52.562Z"
+        }
+      }
+    },
+    "sv09-161|normal": {
+      "eur": 14.78,
+      "confidence": "medium",
+      "spread": null,
+      "flags": [
+        "single_source"
+      ],
+      "cardmarketUrl": null,
+      "sources": {
+        "tcgdex": {
+          "value": 14.78,
+          "field": "trend",
+          "reliable": true,
+          "updated": "2026-12-14T12:23:52.562Z"
+        }
+      }
+    },
+    "svp-203|normal": {
+      "eur": 6.24,
+      "confidence": "low",
+      "spread": 2.16,
+      "flags": [
+        "sources_diverge"
+      ],
+      "cardmarketUrl": "https://prices.pokemontcg.io/cardmarket/svp-203",
+      "sources": {
+        "ptcg": {
+          "value": 7.32,
+          "field": "trendPrice",
+          "reliable": true,
+          "updated": "2025/11/18"
+        },
+        "tcgdex": {
           "value": 5.16,
           "field": "trend",
           "reliable": true,
-          "updated": "2026-12-13T12:23:52.828Z"
+          "updated": "2026-12-14T12:23:52.585Z"
         }
       }
     },
@@ -1105,7 +1117,7 @@
           "value": 5.15,
           "field": "trend",
           "reliable": true,
-          "updated": "2026-12-13T12:23:52.828Z"
+          "updated": "2026-12-14T12:23:52.562Z"
         }
       }
     },
@@ -1122,7 +1134,7 @@
           "value": 4.25,
           "field": "trend",
           "reliable": true,
-          "updated": "2026-12-13T12:23:52.819Z"
+          "updated": "2026-12-14T12:23:52.562Z"
         }
       }
     },
@@ -1143,30 +1155,75 @@
           "value": 1.27,
           "field": "trend",
           "reliable": true,
-          "updated": "2026-12-13T12:23:52.811Z"
+          "updated": "2026-12-14T12:23:52.585Z"
+        }
+      }
+    },
+    "swsh12-057|promo": {
+      "eur": 0.66,
+      "confidence": "low",
+      "spread": null,
+      "flags": [
+        "no_reliable_source"
+      ],
+      "cardmarketUrl": null,
+      "sources": {
+        "tcgdex": {
+          "value": 0.66,
+          "field": "trend",
+          "reliable": false,
+          "updated": "2026-12-14T12:23:52.570Z"
+        }
+      }
+    },
+    "me02-104|normal": {
+      "eur": 1.69,
+      "confidence": "medium",
+      "spread": null,
+      "flags": [
+        "single_source"
+      ],
+      "cardmarketUrl": null,
+      "sources": {
+        "tcgdex": {
+          "value": 1.69,
+          "field": "trend",
+          "reliable": true,
+          "updated": "2026-12-14T12:23:52.592Z"
         }
       }
     },
     "swshp-SWSH282|normal": {
-      "eur": 3.5,
-      "confidence": "low",
-      "spread": 1.07,
+      "eur": 4.04,
+      "confidence": "medium",
+      "spread": null,
       "flags": [
-        "sources_diverge"
+        "single_source"
       ],
-      "cardmarketUrl": "https://prices.pokemontcg.io/cardmarket/swshp-SWSH282",
+      "cardmarketUrl": null,
       "sources": {
-        "ptcg": {
-          "value": 2.97,
-          "field": "trendPrice",
-          "reliable": true,
-          "updated": "2025/11/18"
-        },
         "tcgdex": {
           "value": 4.04,
           "field": "trend",
           "reliable": true,
-          "updated": "2026-12-13T12:23:52.816Z"
+          "updated": "2026-12-14T12:23:52.562Z"
+        }
+      }
+    },
+    "me02-106|normal": {
+      "eur": 12.29,
+      "confidence": "medium",
+      "spread": null,
+      "flags": [
+        "single_source"
+      ],
+      "cardmarketUrl": null,
+      "sources": {
+        "tcgdex": {
+          "value": 12.29,
+          "field": "trend",
+          "reliable": true,
+          "updated": "2026-12-14T12:23:52.568Z"
         }
       }
     },
@@ -1189,41 +1246,7 @@
           "value": 0.74,
           "field": "trend",
           "reliable": false,
-          "updated": "2026-12-13T12:23:52.816Z"
-        }
-      }
-    },
-    "sv09-161|normal": {
-      "eur": 14.78,
-      "confidence": "medium",
-      "spread": null,
-      "flags": [
-        "single_source"
-      ],
-      "cardmarketUrl": null,
-      "sources": {
-        "tcgdex": {
-          "value": 14.78,
-          "field": "trend",
-          "reliable": true,
-          "updated": "2026-12-13T12:23:52.819Z"
-        }
-      }
-    },
-    "swsh12-057|promo": {
-      "eur": 0.66,
-      "confidence": "low",
-      "spread": null,
-      "flags": [
-        "no_reliable_source"
-      ],
-      "cardmarketUrl": null,
-      "sources": {
-        "tcgdex": {
-          "value": 0.66,
-          "field": "trend",
-          "reliable": false,
-          "updated": "2026-12-13T12:23:52.819Z"
+          "updated": "2026-12-14T12:23:52.592Z"
         }
       }
     },
@@ -1240,75 +1263,7 @@
           "value": 1,
           "field": "trend",
           "reliable": false,
-          "updated": "2026-12-13T12:23:52.811Z"
-        }
-      }
-    },
-    "me02.5-225|normal": {
-      "eur": 6.09,
-      "confidence": "medium",
-      "spread": null,
-      "flags": [
-        "single_source"
-      ],
-      "cardmarketUrl": null,
-      "sources": {
-        "tcgdex": {
-          "value": 6.09,
-          "field": "trend",
-          "reliable": true,
-          "updated": "2026-12-13T12:23:52.816Z"
-        }
-      }
-    },
-    "me02-104|normal": {
-      "eur": 1.69,
-      "confidence": "medium",
-      "spread": null,
-      "flags": [
-        "single_source"
-      ],
-      "cardmarketUrl": null,
-      "sources": {
-        "tcgdex": {
-          "value": 1.69,
-          "field": "trend",
-          "reliable": true,
-          "updated": "2026-12-13T12:23:52.819Z"
-        }
-      }
-    },
-    "sv09-164|normal": {
-      "eur": 4.75,
-      "confidence": "medium",
-      "spread": null,
-      "flags": [
-        "single_source"
-      ],
-      "cardmarketUrl": null,
-      "sources": {
-        "tcgdex": {
-          "value": 4.75,
-          "field": "trend",
-          "reliable": true,
-          "updated": "2026-12-13T12:23:52.819Z"
-        }
-      }
-    },
-    "me02-106|normal": {
-      "eur": 12.29,
-      "confidence": "medium",
-      "spread": null,
-      "flags": [
-        "single_source"
-      ],
-      "cardmarketUrl": null,
-      "sources": {
-        "tcgdex": {
-          "value": 12.29,
-          "field": "trend",
-          "reliable": true,
-          "updated": "2026-12-13T12:23:52.819Z"
+          "updated": "2026-12-14T12:23:52.562Z"
         }
       }
     },
@@ -1325,102 +1280,7 @@
           "value": 6.11,
           "field": "trend",
           "reliable": true,
-          "updated": "2026-12-13T12:23:52.803Z"
-        }
-      }
-    },
-    "2024sv-13|normal": {
-      "eur": 0.1,
-      "confidence": "medium",
-      "spread": null,
-      "flags": [
-        "single_source"
-      ],
-      "cardmarketUrl": null,
-      "sources": {
-        "tcgdex": {
-          "value": 0.1,
-          "field": "trend",
-          "reliable": true,
-          "updated": "2026-12-13T12:23:52.819Z"
-        }
-      }
-    },
-    "me01-154|normal": {
-      "eur": 4.31,
-      "confidence": "medium",
-      "spread": null,
-      "flags": [
-        "single_source"
-      ],
-      "cardmarketUrl": null,
-      "sources": {
-        "tcgdex": {
-          "value": 4.31,
-          "field": "trend",
-          "reliable": true,
-          "updated": "2026-12-13T12:23:52.829Z"
-        }
-      }
-    },
-    "sv10.5b-154|normal": {
-      "eur": 23.24,
-      "confidence": "medium",
-      "spread": null,
-      "flags": [
-        "single_source"
-      ],
-      "cardmarketUrl": null,
-      "sources": {
-        "tcgdex": {
-          "value": 23.24,
-          "field": "trend",
-          "reliable": true,
-          "updated": "2026-12-13T12:23:52.819Z"
-        }
-      }
-    },
-    "mep-070|normal": {
-      "eur": 2.5,
-      "confidence": "medium",
-      "spread": null,
-      "flags": [
-        "single_source"
-      ],
-      "cardmarketUrl": null,
-      "sources": {
-        "tcgdex": {
-          "value": 2.5,
-          "field": "trend",
-          "reliable": true,
-          "updated": "2026-12-13T12:23:52.824Z"
-        }
-      }
-    },
-    "swsh12.5-GG18|normal": {
-      "eur": null,
-      "confidence": "none",
-      "spread": null,
-      "flags": [
-        "no_data"
-      ],
-      "cardmarketUrl": null,
-      "sources": {}
-    },
-    "me02.5-227|normal": {
-      "eur": 3.9,
-      "confidence": "medium",
-      "spread": null,
-      "flags": [
-        "single_source"
-      ],
-      "cardmarketUrl": null,
-      "sources": {
-        "tcgdex": {
-          "value": 3.9,
-          "field": "trend",
-          "reliable": true,
-          "updated": "2026-12-13T12:23:52.824Z"
+          "updated": "2026-12-14T12:23:52.562Z"
         }
       }
     },
@@ -1437,7 +1297,24 @@
           "value": 1.76,
           "field": "trend",
           "reliable": true,
-          "updated": "2026-12-13T12:23:52.803Z"
+          "updated": "2026-12-14T12:23:52.592Z"
+        }
+      }
+    },
+    "me01-154|normal": {
+      "eur": 4.31,
+      "confidence": "medium",
+      "spread": null,
+      "flags": [
+        "single_source"
+      ],
+      "cardmarketUrl": null,
+      "sources": {
+        "tcgdex": {
+          "value": 4.31,
+          "field": "trend",
+          "reliable": true,
+          "updated": "2026-12-14T12:23:52.585Z"
         }
       }
     },
@@ -1454,22 +1331,12 @@
           "value": 1.45,
           "field": "trend",
           "reliable": true,
-          "updated": "2026-12-13T12:23:52.799Z"
+          "updated": "2026-12-14T12:23:52.554Z"
         }
       }
     },
-    "swsh12.5-GG03|normal": {
-      "eur": null,
-      "confidence": "none",
-      "spread": null,
-      "flags": [
-        "no_data"
-      ],
-      "cardmarketUrl": null,
-      "sources": {}
-    },
-    "me03-123|normal": {
-      "eur": 30.36,
+    "2024sv-13|normal": {
+      "eur": 0.1,
       "confidence": "medium",
       "spread": null,
       "flags": [
@@ -1478,10 +1345,78 @@
       "cardmarketUrl": null,
       "sources": {
         "tcgdex": {
-          "value": 30.36,
+          "value": 0.1,
           "field": "trend",
           "reliable": true,
-          "updated": "2026-12-13T12:23:52.819Z"
+          "updated": "2026-12-14T12:23:52.553Z"
+        }
+      }
+    },
+    "sv09-164|normal": {
+      "eur": 4.75,
+      "confidence": "medium",
+      "spread": null,
+      "flags": [
+        "single_source"
+      ],
+      "cardmarketUrl": null,
+      "sources": {
+        "tcgdex": {
+          "value": 4.75,
+          "field": "trend",
+          "reliable": true,
+          "updated": "2026-12-14T12:23:52.568Z"
+        }
+      }
+    },
+    "mep-070|normal": {
+      "eur": 2.5,
+      "confidence": "medium",
+      "spread": null,
+      "flags": [
+        "single_source"
+      ],
+      "cardmarketUrl": null,
+      "sources": {
+        "tcgdex": {
+          "value": 2.5,
+          "field": "trend",
+          "reliable": true,
+          "updated": "2026-12-14T12:23:52.575Z"
+        }
+      }
+    },
+    "me02.5-225|normal": {
+      "eur": 6.09,
+      "confidence": "medium",
+      "spread": null,
+      "flags": [
+        "single_source"
+      ],
+      "cardmarketUrl": null,
+      "sources": {
+        "tcgdex": {
+          "value": 6.09,
+          "field": "trend",
+          "reliable": true,
+          "updated": "2026-12-14T12:23:52.562Z"
+        }
+      }
+    },
+    "me02.5-227|normal": {
+      "eur": 3.9,
+      "confidence": "medium",
+      "spread": null,
+      "flags": [
+        "single_source"
+      ],
+      "cardmarketUrl": null,
+      "sources": {
+        "tcgdex": {
+          "value": 3.9,
+          "field": "trend",
+          "reliable": true,
+          "updated": "2026-12-14T12:23:52.568Z"
         }
       }
     },
@@ -1498,7 +1433,41 @@
           "value": 15.96,
           "field": "trend",
           "reliable": true,
-          "updated": "2026-12-13T12:23:52.824Z"
+          "updated": "2026-12-14T12:23:52.562Z"
+        }
+      }
+    },
+    "sv10.5b-154|normal": {
+      "eur": 23.24,
+      "confidence": "medium",
+      "spread": null,
+      "flags": [
+        "single_source"
+      ],
+      "cardmarketUrl": null,
+      "sources": {
+        "tcgdex": {
+          "value": 23.24,
+          "field": "trend",
+          "reliable": true,
+          "updated": "2026-12-14T12:23:52.562Z"
+        }
+      }
+    },
+    "me03-123|normal": {
+      "eur": 30.36,
+      "confidence": "medium",
+      "spread": null,
+      "flags": [
+        "single_source"
+      ],
+      "cardmarketUrl": null,
+      "sources": {
+        "tcgdex": {
+          "value": 30.36,
+          "field": "trend",
+          "reliable": true,
+          "updated": "2026-12-14T12:23:52.575Z"
         }
       }
     },
@@ -1515,7 +1484,34 @@
           "value": 4.55,
           "field": "trend",
           "reliable": true,
-          "updated": "2026-12-13T12:23:52.824Z"
+          "updated": "2026-12-14T12:23:52.575Z"
+        }
+      }
+    },
+    "swsh12.5-GG18|normal": {
+      "eur": null,
+      "confidence": "none",
+      "spread": null,
+      "flags": [
+        "no_data"
+      ],
+      "cardmarketUrl": null,
+      "sources": {}
+    },
+    "sv02-251|normal": {
+      "eur": 1.18,
+      "confidence": "medium",
+      "spread": null,
+      "flags": [
+        "single_source"
+      ],
+      "cardmarketUrl": null,
+      "sources": {
+        "tcgdex": {
+          "value": 1.18,
+          "field": "trend",
+          "reliable": true,
+          "updated": "2026-12-14T12:23:52.570Z"
         }
       }
     },
@@ -1532,24 +1528,7 @@
           "value": 1.35,
           "field": "trend",
           "reliable": true,
-          "updated": "2026-12-13T12:23:52.828Z"
-        }
-      }
-    },
-    "sv02-251|normal": {
-      "eur": 1.18,
-      "confidence": "medium",
-      "spread": null,
-      "flags": [
-        "single_source"
-      ],
-      "cardmarketUrl": null,
-      "sources": {
-        "tcgdex": {
-          "value": 1.18,
-          "field": "trend",
-          "reliable": true,
-          "updated": "2026-12-13T12:23:52.819Z"
+          "updated": "2026-12-14T12:23:52.553Z"
         }
       }
     },
@@ -1566,7 +1545,7 @@
           "value": 2.2,
           "field": "trend",
           "reliable": true,
-          "updated": "2026-12-13T12:23:52.819Z"
+          "updated": "2026-12-14T12:23:52.568Z"
         }
       }
     },
@@ -1580,56 +1559,15 @@
       "cardmarketUrl": null,
       "sources": {}
     },
-    "sv10.5b-087|normal": {
-      "eur": 23.3,
-      "confidence": "medium",
+    "swsh12.5-GG03|normal": {
+      "eur": null,
+      "confidence": "none",
       "spread": null,
       "flags": [
-        "single_source"
+        "no_data"
       ],
       "cardmarketUrl": null,
-      "sources": {
-        "tcgdex": {
-          "value": 23.3,
-          "field": "trend",
-          "reliable": true,
-          "updated": "2026-12-13T12:23:52.829Z"
-        }
-      }
-    },
-    "2021swsh-16|normal": {
-      "eur": 0.34,
-      "confidence": "medium",
-      "spread": null,
-      "flags": [
-        "single_source"
-      ],
-      "cardmarketUrl": null,
-      "sources": {
-        "tcgdex": {
-          "value": 0.34,
-          "field": "trend",
-          "reliable": true,
-          "updated": "2026-12-13T12:23:52.819Z"
-        }
-      }
-    },
-    "mep-044|normal": {
-      "eur": 3.19,
-      "confidence": "medium",
-      "spread": null,
-      "flags": [
-        "single_source"
-      ],
-      "cardmarketUrl": null,
-      "sources": {
-        "tcgdex": {
-          "value": 3.19,
-          "field": "trend",
-          "reliable": true,
-          "updated": "2026-12-13T12:23:52.799Z"
-        }
-      }
+      "sources": {}
     },
     "sv10.5w-096|normal": {
       "eur": 25.27,
@@ -1644,12 +1582,12 @@
           "value": 25.27,
           "field": "trend",
           "reliable": true,
-          "updated": "2026-12-13T12:23:52.796Z"
+          "updated": "2026-12-14T12:23:52.562Z"
         }
       }
     },
-    "mep-061|normal": {
-      "eur": 6.96,
+    "sv10.5b-087|normal": {
+      "eur": 23.3,
       "confidence": "medium",
       "spread": null,
       "flags": [
@@ -1658,10 +1596,10 @@
       "cardmarketUrl": null,
       "sources": {
         "tcgdex": {
-          "value": 6.96,
+          "value": 23.3,
           "field": "trend",
           "reliable": true,
-          "updated": "2026-12-13T12:23:52.819Z"
+          "updated": "2026-12-14T12:23:52.553Z"
         }
       }
     },
@@ -1678,24 +1616,7 @@
           "value": 4.69,
           "field": "trend",
           "reliable": true,
-          "updated": "2026-12-13T12:23:52.816Z"
-        }
-      }
-    },
-    "me05-095|normal": {
-      "eur": 1.94,
-      "confidence": "medium",
-      "spread": null,
-      "flags": [
-        "single_source"
-      ],
-      "cardmarketUrl": null,
-      "sources": {
-        "tcgdex": {
-          "value": 1.94,
-          "field": "trend",
-          "reliable": true,
-          "updated": "2026-12-13T12:23:52.824Z"
+          "updated": "2026-12-14T12:23:52.587Z"
         }
       }
     },
@@ -1712,12 +1633,12 @@
           "value": 6.29,
           "field": "trend",
           "reliable": true,
-          "updated": "2026-12-13T12:23:52.828Z"
+          "updated": "2026-12-14T12:23:52.562Z"
         }
       }
     },
-    "mep-063|normal": {
-      "eur": 4.81,
+    "mep-044|normal": {
+      "eur": 3.19,
       "confidence": "medium",
       "spread": null,
       "flags": [
@@ -1726,10 +1647,61 @@
       "cardmarketUrl": null,
       "sources": {
         "tcgdex": {
-          "value": 4.81,
+          "value": 3.19,
           "field": "trend",
           "reliable": true,
-          "updated": "2026-12-13T12:23:52.796Z"
+          "updated": "2026-12-14T12:23:52.562Z"
+        }
+      }
+    },
+    "mep-061|normal": {
+      "eur": 6.96,
+      "confidence": "medium",
+      "spread": null,
+      "flags": [
+        "single_source"
+      ],
+      "cardmarketUrl": null,
+      "sources": {
+        "tcgdex": {
+          "value": 6.96,
+          "field": "trend",
+          "reliable": true,
+          "updated": "2026-12-14T12:23:52.585Z"
+        }
+      }
+    },
+    "me05-095|normal": {
+      "eur": 1.94,
+      "confidence": "medium",
+      "spread": null,
+      "flags": [
+        "single_source"
+      ],
+      "cardmarketUrl": null,
+      "sources": {
+        "tcgdex": {
+          "value": 1.94,
+          "field": "trend",
+          "reliable": true,
+          "updated": "2026-12-14T12:23:52.554Z"
+        }
+      }
+    },
+    "2021swsh-16|normal": {
+      "eur": 0.34,
+      "confidence": "medium",
+      "spread": null,
+      "flags": [
+        "single_source"
+      ],
+      "cardmarketUrl": null,
+      "sources": {
+        "tcgdex": {
+          "value": 0.34,
+          "field": "trend",
+          "reliable": true,
+          "updated": "2026-12-14T12:23:52.562Z"
         }
       }
     },
@@ -1746,7 +1718,24 @@
           "value": 0.14,
           "field": "trend",
           "reliable": true,
-          "updated": "2026-12-13T12:23:52.819Z"
+          "updated": "2026-12-14T12:23:52.553Z"
+        }
+      }
+    },
+    "mep-063|normal": {
+      "eur": 4.81,
+      "confidence": "medium",
+      "spread": null,
+      "flags": [
+        "single_source"
+      ],
+      "cardmarketUrl": null,
+      "sources": {
+        "tcgdex": {
+          "value": 4.81,
+          "field": "trend",
+          "reliable": true,
+          "updated": "2026-12-14T12:23:52.553Z"
         }
       }
     }
